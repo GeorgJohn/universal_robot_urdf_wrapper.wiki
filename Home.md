@@ -1,4 +1,4 @@
 Welcome to the Universal Robot URDF wrapper wiki!
 
 
-For more information, please check out the Readme.md at the main repository. 
+For more information, please check out the (README)[https://github.com/GeorgJohn/universal_robot_urdf_wrapper/blob/main/README.md] at the main repository. 
